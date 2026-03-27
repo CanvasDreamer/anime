@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeVerse - Врата в мир аниме</title>
+    <link rel="stylesheet" href="anime-ultimate.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="anime-verse">
+    <!-- Анимированные частицы сакуры -->
+    <div class="sakura-particles"></div>
+    
+    <!-- Парящие аниме-персонажи -->
+    <div class="floating-characters">
+        <div class="character naruto"></div>
+        <div class="character totoro"></div>
+        <div class="character pikachu"></div>
+    </div>
+
+    <div class="anime-reg-container">
+        <div class="anime-reg-card glass-effect">
+            <div class="anime-logo">
+                <span class="logo-icon">🎌</span>
+                <h1>Anime<span class="gradient-text">Verse</span></h1>
+                <p class="subtitle">Твоя вселенная аниме в одном месте</p>
+            </div>
+            
+            <form name="signup" id="registration-form" action="#" method="post">
+                <div class="form-group floating-label">
+                    <input type="text" id="username" name="username" placeholder=" " required minlength="3" maxlength="20">
+                    <label for="username">Имя пользователя</label>
+                    <div class="input-underline"></div>
+                    <small class="error-message" id="username-error"></small>
+                </div>
+
+                <div class="form-group floating-label">
+                    <input type="email" id="email" name="email" placeholder=" " required>
+                    <label for="email">E-mail</label>
+                    <div class="input-underline"></div>
+                    <small class="error-message" id="email-error"></small>
+                </div>
+
+                <div class="form-group floating-label">
+                    <input type="password" id="password" name="password" placeholder=" " required minlength="6">
+                    <label for="password">Пароль</label>
+                    <div class="input-underline"></div>
+                    <div class="password-strength">
+                        <div class="strength-bar"></div>
+                        <span class="strength-text"></span>
+                    </div>
+                    <small class="error-message" id="password-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label class="glowing-label">🎭 Любимый жанр</label>
+                    <div class="genre-pills">
+                        <label class="pill">
+                            <input type="radio" name="favorite-genre" value="shonen" checked>
+                            <span class="pill-content">🔥 Сёнэн</span>
+                        </label>
+                        <label class="pill">
+                            <input type="radio" name="favorite-genre" value="shojo">
+                            <span class="pill-content">💖 Сёдзё</span>
+                        </label>
+                        <label class="pill">
+                            <input type="radio" name="favorite-genre" value="seinen">
+                            <span class="pill-content">🥋 Сэйнэн</span>
+                        </label>
+                        <label class="pill">
+                            <input type="radio" name="favorite-genre" value="slice-of-life">
+                            <span class="pill-content">☕ Повседневность</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="glowing-label">📅 Дата рождения</label>
+                    <div class="birthdate-picker">
+                        <select id="birth-year" class="neon-select" required>
+                            <option value="">Год</option>
+                        </select>
+                        <select id="birth-month" class="neon-select" required>
+                            <option value="">Месяц</option>
+                        </select>
+                        <select id="birth-day" class="neon-select" required>
+                            <option value="">День</option>
+                        </select>
+                    </div>
+                    <small class="error-message" id="birthdate-error"></small>
+                </div>
+
+                <div class="form-group checkbox-group futuristic-checkbox">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="rules" id="rules" required>
+                        <span class="checkbox-custom"></span>
+                        <span class="checkbox-text">Я принимаю <a href="#" id="rules-link">Правила Аниме-Вселенной</a></span>
+                    </label>
+                    <small class="error-message" id="rules-error"></small>
+                </div>
+
+                <button type="submit" class="anime-btn anime-btn-primary pulse-animation">
+                    <span>✨ Войти в Аниме-Вселенную</span>
+                    <div class="btn-particle"></div>
+                </button>
+                
+                <div class="form-footer">
+                    <a href="anime-ultimate.html" class="anime-btn anime-btn-link">Уже есть коллекция →</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно с правилами -->
+    <div id="rules-modal" class="anime-modal">
+        <div class="anime-modal-content glass-effect">
+            <span class="close">&times;</span>
+            <h2>📜 Конституция Аниме-Вселенной</h2>
+            <div class="rules-text">
+                <div class="rule-item">
+                    <span class="rule-number">01</span>
+                    <p>Не спамить и не токсичить</p>
+                </div>
+                <div class="rule-item">
+                    <span class="rule-number">02</span>
+                    <p>Уважать чужой вкус</p>
+                </div>
+                <div class="rule-item">
+                    <span class="rule-number">03</span>
+                    <p>Делиться годнотой и рекомендациями</p>
+                </div>
+                <div class="rule-item">
+                    <span class="rule-number">04</span>
+                    <p>Не спойлерить без предупреждения</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Музыкальный плеер -->
+    <div class="music-player-widget minimized">
+        <div class="player-controls">
+            <button class="player-toggle">🎵</button>
+            <div class="player-info">
+                <span class="song-title">Anime Openings Mix</span>
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="anime-ultimate-reg.js"></script>
+</body>
+</html>
